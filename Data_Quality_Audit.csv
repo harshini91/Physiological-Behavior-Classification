@@ -1,0 +1,25 @@
+Row_Index,Behavior,Start_Time,Stop_Time,Missing_Feature_Count,Invalid_Interval,Duration_Difference_Seconds,EDA_Samples_ZeroOrMissing,HR_Samples_ZeroOrMissing,BVP_Samples_ZeroOrMissing,TEMP_Samples_ZeroOrMissing,ACC_Samples_ZeroOrMissing
+0,Sings,46.052,52.553,0,False,0.0,False,False,False,False,False
+1,Makes a Move,190.224,191.725,7,False,0.0,False,False,False,False,False
+2,Makes a Move,195.802,198.224,0,False,0.0,False,False,False,False,False
+3,Makes a Move,204.305,209.725,0,False,8.881784197001252e-16,False,False,False,False,False
+4,Makes a Move,215.051,218.963,0,False,0.0,False,False,False,False,False
+5,Makes a Move,224.554,229.715,0,False,0.0,False,False,False,False,False
+6,Makes a Move,262.964,274.463,0,False,0.0,False,False,False,False,False
+7,Sings,294.965,301.715,0,False,0.0,False,False,False,False,False
+8,Shows Emotions,304.925,308.674,0,False,0.0,False,False,False,False,False
+9,Shows Emotions,314.923,322.674,0,False,0.0,False,False,False,False,False
+10,Shows Emotions,324.672,327.174,0,False,0.0,False,False,False,False,False
+11,Shows Emotions,333.175,337.674,0,False,0.0,False,False,False,False,False
+12,Shows Emotions,342.923,350.675,0,False,0.0,False,False,False,False,False
+13,Shows Emotions,355.672,367.924,0,False,0.0,False,False,False,False,False
+14,Shows a Body Part,392.173,398.354,0,False,0.0,False,False,False,False,False
+15,Shows a Body Part,405.674,410.352,0,False,0.0,False,False,False,False,False
+16,Shows a Body Part,443.254,447.672,0,False,0.0,False,False,False,False,False
+17,Shows a Body Part,455.673,458.503,0,False,0.0,False,False,False,False,False
+18,Shows a Body Part,464.173,466.753,0,False,0.0,False,False,False,False,False
+19,Shows a Body Part,472.923,476.675,0,False,0.0,False,False,False,False,False
+20,Makes a Move,537.926,543.425,0,False,0.0,False,False,False,False,False
+21,Sings,656.925,663.925,0,False,0.0,False,False,False,False,False
+22,Sings,701.924,709.924,0,False,0.0,False,False,False,False,False
+23,Sings,736.927,744.664,0,False,0.0,False,False,False,False,False
