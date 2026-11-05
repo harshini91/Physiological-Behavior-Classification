@@ -68,10 +68,10 @@ Seven feature values are missing. They remain missing in the cleaned feature tab
 ```text
 .
 ├── README.md
-├── PDS_Complete_Progress_Inspection_Cleaning_EDA.ipynb
+├── Complete_Progress_Inspection_Cleaning_EDA.ipynb
 ├── GUT-C01-S02-20210621_advanced_features(1).csv
-├── PDS_Cleaned_Features_No_Imputation.csv
-├── PDS_Data_Quality_Audit.csv
+├── Cleaned_Features_No_Imputation.csv
+├── Data_Quality_Audit.csv
 ├── figures/
 │   ├── 01_behavior_counts.png
 │   ├── 02_hr_histogram.png
@@ -92,7 +92,7 @@ Seven feature values are missing. They remain missing in the cleaned feature tab
    pip install -r requirements.txt
    ```
 
-3. Launch Jupyter Notebook or JupyterLab and open `PDS_Complete_Progress_Inspection_Cleaning_EDA.ipynb`.
+3. Launch Jupyter Notebook or JupyterLab and open `Complete_Progress_Inspection_Cleaning_EDA.ipynb`.
 4. Keep `GUT-C01-S02-20210621_advanced_features(1).csv` in the same folder as the notebook. The loading cell checks the author's Windows path first, then looks for the local CSV filename.
 5. Run cells from top to bottom. The notebook can write `PDS_Cleaned_Features_No_Imputation.csv` to the working directory.
 
